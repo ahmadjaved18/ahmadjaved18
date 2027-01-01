@@ -2,7 +2,7 @@
 
 **AI Engineer at Algotix AI.** I build agentic systems that hold up in production: agent runtimes, tool calling over MCP (Model Context Protocol), retrieval pipelines, and the evaluation and observability that keep them reliable. I work across the full stack, from LLM orchestration in Python and TypeScript to the APIs, databases and interfaces around it.
 
-- Based in Bahawalpur, Pakistan
+- Based in Lahore, Pakistan
 - BS Software Engineering, The Islamia University of Bahawalpur (CGPA 3.80)
 - Open to AI, open-source and full-stack collaborations
 
@@ -36,3 +36,20 @@
 
 - **Winner**, Harvard CS50 Puzzle Day 2026
 - **Certiport IT Specialist**: Data Analytics (2026)
+
+## GitHub activity
+
+<div align="center">
+  <img height="175" src="https://streak-stats.demolab.com/?user=ahmadjaved18&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img height="175" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ahmadjaved18&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&card_width=360" alt="Top languages" />
+</div>
+
+## Contribution snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmadjaved18/ahmadjaved18/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmadjaved18/ahmadjaved18/output/github-snake.svg" />
+    <img alt="Snake eating the GitHub contribution graph" src="https://raw.githubusercontent.com/ahmadjaved18/ahmadjaved18/output/github-snake.svg" />
+  </picture>
+</div>
